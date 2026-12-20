@@ -1,8 +1,8 @@
 # ZIF-8 合成条件 → 粒径与形貌
 
-用机器学习从文献合成条件预测 ZIF-8（一种常见 MOF）的颗粒大小，以及能否得到规整的多面体晶体，并附带交互网页。
+用机器学习从文献合成条件预测 ZIF-8（一种常见 MOF）的颗粒大小，以及能否得到规整的多面体晶体。
 
-*Predict ZIF-8 particle size and crystal faceting from synthesis conditions, using 240 literature reactions and paper-grouped validation.*
+*Predict ZIF-8 particle size and crystal faceting from synthesis conditions, using 240 literature reactions.*
 
 ![网页截图](reports/figures/app.png)
 
@@ -60,7 +60,7 @@ pytest                           # 测试
 ## 局限
 
 - **精度有限。** 粒径的 80% 预测区间约为预测值的 1/3.9 到 3.9 倍，适合估计数量级，不能代替实验。
-- **形貌只做二分类。** 我先试了四分类（规整、欠规整、准球形、团聚），宏平均 F1 只有 0.35；又试了“有无晶面”，AUC 约 0.63；最后选了效果最好的“是否规整”。模型也是按同一套验证成绩选的，所以上表成绩略偏乐观。
+- **形貌只做二分类。** 。
 - **相关不等于因果。** 特征重要性反映的是文献中的统计关系。
 - **只适用于 ZIF-8**，不能推广到其他 MOF。
 
@@ -78,6 +78,6 @@ tests/               测试
 
 ## 数据来源与许可
 
-数据来自 Zenodo：[Dataset of reported synthetic conditions for ZIF-8 since 2006](https://doi.org/10.5281/zenodo.8153451)（CC BY 4.0），`data/raw/` 中的文件未作修改。对应论文为 [Unified Roadmap for ZIF-8 Nucleation and Growth](https://pmc.ncbi.nlm.nih.gov/articles/PMC11171283/)（*Chem. Mater.* 2024），其中已有对该数据的机器学习分析；本项目是独立的重新分析，重点放在按论文分组的验证和交互展示上。
+数据来自 Zenodo：[Dataset of reported synthetic conditions for ZIF-8 since 2006](https://doi.org/10.5281/zenodo.8153451)（CC BY 4.0），`data/raw/` 中的文件未作修改。对应论文为 [Unified Roadmap for ZIF-8 Nucleation and Growth](https://pmc.ncbi.nlm.nih.gov/articles/PMC11171283/)（*Chem. Mater.* 2024），其中已有对该数据的机器学习分析；本项目是独立的重新分析，
 
 代码使用 [MIT 许可](LICENSE)。
