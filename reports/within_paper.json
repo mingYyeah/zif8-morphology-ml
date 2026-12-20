@@ -1,0 +1,34 @@
+{
+  "ligand_zn_ratio": {
+    "pairs": 35,
+    "papers": 8,
+    "papers_size_decreases": 7,
+    "papers_size_increases": 1,
+    "pairs_size_decreases": 32,
+    "pairs_size_increases": 2
+  },
+  "temperature_C": {
+    "pairs": 63,
+    "papers": 2,
+    "papers_size_decreases": 1,
+    "papers_size_increases": 1,
+    "pairs_size_decreases": 30,
+    "pairs_size_increases": 32
+  },
+  "time_min": {
+    "pairs": 47,
+    "papers": 4,
+    "papers_size_decreases": 0,
+    "papers_size_increases": 4,
+    "pairs_size_decreases": 3,
+    "pairs_size_increases": 39
+  },
+  "modulator_zn_ratio": {
+    "pairs": 50,
+    "papers": 6,
+    "papers_size_decreases": 4,
+    "papers_size_increases": 2,
+    "pairs_size_decreases": 40,
+    "pairs_size_increases": 7
+  }
+}

@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.6
+joblib>=1.4
+matplotlib>=3.9
+plotly>=6.0
+streamlit>=1.52
+pytest>=8.0

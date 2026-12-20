@@ -1,0 +1,255 @@
+Paper_number	DOI	Molar_ratio	Zinc_salt	Zinc	HmIm	Solvent_name	Solvent	Modulator_name	Modulador	Temperature	Reaction_time	Stirring	Systematic	Particle_morphology	DLS_Diameter	PDI_DLS	Rg	TEM_SEM_Diameter	SAXS_Diameter	Scherrer_equation_Diameter	BET_surface_area
+1	10.1021/cm900166h	1:8:1000	Zn(NO3)2·6H2O	9.870	79.040	Methanol	9888.000	-	-	RT	60	Yes	Yes	Faceted	49	0.09	20.4	40	n/r	n/r	962
+1	10.1021/cm900166h	1:8:1165	Zn(NO3)2·6H2O	2.000	16.000	DMF	2325.000	-	-	RT	1080	-	Yes	Poor-faceted	-	-	-	40	n/r	n/r	-
+2	10.1021/cm103571y	1:4:1000	Zn(NO3)2·6H2O	2.469	9.874	Methanol	2472.000	-	-	RT	1440	Initial	Yes	Faceted	-	-	-	65	88	n/r	-
+2	10.1021/cm103571y	1:4:1000	Zn(NO3)2·6H2O	2.469	9.874	Methanol	2472.000	1-methylimidazole	9.874	RT	1440	Initial	Yes	Faceted	-	-	-	3200*	n/r	n/r	-
+2	10.1021/cm103571y	1:4:1000	Zn(NO3)2·6H2O	2.469	9.874	Methanol	2472.000	Sodium formate	9.874	RT	1440	Initial	Yes	Faceted	-	-	-	1140*	n/r	n/r	-
+2	10.1021/cm103571y	1:4:1000	Zn(NO3)2·6H2O	2.469	9.874	Methanol	2472.000	n-butylamine	9.864	RT	1440	Initial	Yes	-	-	-	-	20	17	18	1617
+2	10.1021/cm103571y	1:2:1000	Zn(NO3)2·6H2O	2.469	4.937	Methanol	2472.000	n-butylamine	9.864	RT	1440	Initial	Yes	-	-	-	-	-	39	45	-
+2	10.1021/cm103571y	1:4:1000	Zn(NO3)2·6H2O	2.469	9.874	Methanol	2472.000	n-butylamine	4.937	RT	1440	Initial	Yes	-	-	-	-	-	9	10	-
+2	10.1021/cm103571y	1:4:5022	Zn(NO3)2·6H2O	2.469	9.874	Methanol	12360.000	n-butylamine	9.864	RT	1440	Initial	Yes	-	-	-	-	-	20	24	-
+2	10.1021/cm103571y	1:2:5022	Zn(NO3)2·6H2O	2.469	4.937	Methanol	12360.000	n-butylamine	9.864	RT	1440	Initial	Yes	-	-	-	-	-	40	55	-
+2	10.1021/cm103571y	1:4:5022	Zn(NO3)2·6H2O	2.469	9.874	Methanol	12360.000	n-butylamine	4.937	RT	1440	Initial	Yes	-	-	-	-	-	9	9	-
+2	10.1021/cm103571y	1:4:502	Zn(NO3)2·6H2O	2.469	9.874	Methanol	1236.000	n-butylamine	9.864	RT	1440	Initial	Yes	-	-	-	-	-	16	16	-
+2	10.1021/cm103571y	1:2:502	Zn(NO3)2·6H2O	2.469	4.937	Methanol	1236.000	n-butylamine	9.864	RT	1440	Initial	Yes	-	-	-	-	-	42	43	-
+2	10.1021/cm103571y	1:4:502	Zn(NO3)2·6H2O	2.469	9.874	Methanol	1236.000	n-butylamine	4.937	RT	1440	Initial	Yes	-	-	-	-	-	8	10	-
+3	10.1039/C1CE06002C	1:2:337	ZnCl2	0.220	0.440	Methanol	74.157	Sodium formate	0.110	130	240	-	Yes	Faceted	-	-	-	71000	-	-	1450
+3	10.1039/C1CE06002C	1:2:337	ZnCl2	0.220	0.440	Methanol	74.157	Sodium formate	0.220	130	240	-	Yes	Faceted	-	-	-	59000	-	-	-
+3	10.1039/C1CE06002C	1:2:337	ZnCl2	0.220	0.440	Methanol	74.157	Sodium formate	0.440	130	240	-	Yes	Faceted	-	-	-	51000	-	-	-
+3	10.1039/C1CE06002C	1:2:337	ZnCl2	0.220	0.440	Methanol	74.157	Sodium formate	0.660	130	240	-	Yes	Faceted	-	-	-	25000	-	-	-
+3	10.1039/C1CE06002C	1:2:337	ZnCl2	0.220	0.440	Methanol	74.157	Sodium formate	0.880	130	240	-	Yes	Faceted	-	-	-	23000	-	-	-
+4	10.1039/c3cc38955c	1:3.7:1140	Zn(NO3)2·6H2O	0.867	3.203	Methanol	988.764	-	-	RT	1440	5 min	Yes	Poor-faceted	-	-	-	50	-	-	1530
+4	10.1039/c3cc38955c	1:3.4:1036	Zn(CH3COO)2	0.954	3.203	Methanol	988.764	-	-	RT	1440	5 min	Yes	Faceted	-	-	-	300	-	-	1570
+4	10.1039/c3cc38955c	1:3.4:1036	Zn(CH3COO)2	0.954	3.203	Methanol	988.764	-	-	RT	1440	5 min	Yes	Poor-faceted	-	-	-	2000	-	-	1960
+5	10.1039/c2ce26847g	1:100:2228	Zn(NO3)2·6H2O	2.500	250.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Poor-faceted	-	-	-	250	-	-	1600
+5	10.1039/c2ce26847g	1:80:2228	Zn(NO3)2·6H2O	2.500	200.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Poor-faceted	-	-	-	300	-	-	1580
+5	10.1039/c2ce26847g	1:60:2228	Zn(NO3)2·6H2O	2.500	150.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Poor-faceted	-	-	-	490	-	-	1550
+5	10.1039/c2ce26847g	1:40:2228	Zn(NO3)2·6H2O	2.500	100.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Poor-faceted	-	-	-	1910	-	-	1520
+5	10.1039/c2ce26847g	1:20:2228	Zn(NO3)2·6H2O	2.500	50.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Random	-	-	-	-	-	-	120
+5	10.1039/c2ce26847g	1:20:1784	Zn(NO3)2·6H2O	2.500	50.000	Water	4460.000	-	-	RT	1440	Yes	Yes	Random	-	-	-	-	-	-	150
+5	10.1039/c2ce26847g	1:20:1339	Zn(NO3)2·6H2O	2.500	50.000	Water	3347.500	-	-	RT	1440	Yes	Yes	Random	-	-	-	-	-	-	760
+5	10.1039/c2ce26847g	1:20:895	Zn(NO3)2·6H2O	2.500	50.000	Water	2237.500	-	-	RT	1440	Yes	Yes	Random	-	-	-	-	-	-	1300
+5	10.1039/c2ce26847g	1:20:450	Zn(NO3)2·6H2O	2.500	50.000	Water	1125.000	-	-	RT	1440	Yes	Yes	Random	-	-	-	-	-	-	1480
+5	10.1039/c2ce26847g	1:60:2228	Zn(NO3)2·6H2O	2.500	150.000	Water	5555.556	-	-	RT	5	Yes	Yes	Quasispherical	-	-	-	470*	-	-	1020
+5	10.1039/c2ce26847g	1:60:2228	Zn(NO3)2·6H2O	2.500	150.000	Water	5555.556	-	-	RT	20	Yes	Yes	Poor-faceted	-	-	-	530*	-	-	1510
+5	10.1039/c2ce26847g	1:60:2228	Zn(NO3)2·6H2O	2.500	150.000	Water	5555.556	-	-	RT	60	Yes	Yes	Poor-faceted	-	-	-	498*	-	-	1550
+5	10.1039/c2ce26847g	1:60:2228	Zn(NO3)2·6H2O	2.500	150.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Poor-faceted	-	-	-	635*	-	-	1550
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	Methanol	9888.000	-	-	RT	120	Yes	Yes	Agregated	-	-	-	134*	-	42.1	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	Ethanol	9888.000	-	-	RT	120	Yes	Yes	Agregated	-	-	-	342*	-	31.3	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	n-propanol	9888.000	-	-	RT	120	Yes	Yes	Agregated	-	-	-	212*	-	22.5	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	2-propanol	9888.000	-	-	RT	120	Yes	Yes	Agregated	-	-	-	421*	-	19.7	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	n-butanol	9888.000	-	-	RT	120	Yes	Yes	Agregated	-	-	-	324*	-	24.7	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	2-butanol	9888.000	-	-	RT	120	Yes	Yes	Agregated	-	-	-	372*	-	17.8	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	n-octanol	9888.000	-	-	RT	120	Yes	Yes	Agregated	-	-	-	413*	-	35.2	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	Acetone	9888.000	-	-	RT	120	Yes	Yes	Agregated	-	-	-	-	-	14.8	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	Water	9888.000	-	-	RT	120	Yes	Yes	Agregated	-	-	-	-	-	-	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	DMF	9888.000	-	-	RT	120	Yes	Yes	Agregated	-	-	-	-	-	-	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	Methanol	9888.000	-	-	RT	1	Yes	Yes	-	-	-	-	-	-	-	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	Ethanol	9888.000	-	-	RT	1	Yes	Yes	-	-	-	-	-	-	16.6	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	n-propanol	9888.000	-	-	RT	1	Yes	Yes	-	-	-	-	-	-	16.7	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	2-propanol	9888.000	-	-	RT	1	Yes	Yes	-	-	-	-	-	-	20.1	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	n-butanol	9888.000	-	-	RT	1	Yes	Yes	-	-	-	-	-	-	22.8	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	2-butanol	9888.000	-	-	RT	1	Yes	Yes	-	-	-	-	-	-	18.1	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	n-octanol	9888.000	-	-	RT	1	Yes	Yes	-	-	-	-	-	-	27.7	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	Acetone	9888.000	-	-	RT	1	Yes	Yes	-	-	-	-	-	-	-	-
+6	10.1016/j.jcis.2014.03.014	1:8:700	Zn(NO3)2·6H2O	14.126	113.006	DMF	9888.000	-	-	RT	1	Yes	Yes	-	-	-	-	-	-	-	-
+7	10.1016/j.micromeso.2015.08.041	1:8:997	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	-15	60	Yes	Yes	Quasispherical	-	-	-	78	-	30	1630
+7	10.1016/j.micromeso.2015.08.041	1:8:997	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	-5	60	Yes	Yes	Quasispherical	-	-	-	59	-	30	1711
+7	10.1016/j.micromeso.2015.08.041	1:8:997	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	2	60	Yes	Yes	Quasispherical	-	-	-	56	-	29	1816
+7	10.1016/j.micromeso.2015.08.041	1:8:997	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	25	60	Yes	Yes	Quasispherical	-	-	-	41	-	27	1609
+7	10.1016/j.micromeso.2015.08.041	1:8:997	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	40	60	Yes	Yes	Quasispherical	-	-	-	30	-	23	1953
+7	10.1016/j.micromeso.2015.08.041	1:8:997	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	50	60	Yes	Yes	Quasispherical	-	-	-	26	-	22	1784
+7	10.1016/j.micromeso.2015.08.041	1:8:997	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	60	60	Yes	Yes	Quasispherical	-	-	-	27	-	20	1724
+8	10.1021/acsami.7b04432	1:8:490	Zn(NO3)2·6H2O	8.761	69.884	Methanol	4301.124	-	-	RT	1440	Yes	Yes	Quasispherical	-	-	-	185	-	-	-
+9	10.1021/ja109268m	1:8:700	Zn(NO3)2·6H2O	1.008	8.039	Methanol	705.236	-	-	RT	10	Initial	Yes	Spherical	-	-	-	50	-	-	180
+9	10.1021/ja109268m	1:8:700	Zn(NO3)2·6H2O	1.008	8.039	Methanol	705.236	-	-	RT	30	Initial	Yes	Quasispherical	-	-	-	230	-	-	193
+9	10.1021/ja109268m	1:8:700	Zn(NO3)2·6H2O	1.008	8.039	Methanol	705.236	-	-	RT	40	Initial	Yes	Faceted	-	-	-	230	-	-	489
+9	10.1021/ja109268m	1:8:700	Zn(NO3)2·6H2O	1.008	8.039	Methanol	705.236	-	-	RT	60	Initial	Yes	Faceted	-	-	-	230	-	-	744
+9	10.1021/ja109268m	1:8:700	Zn(NO3)2·6H2O	1.008	8.039	Methanol	705.236	-	-	RT	720	Initial	Yes	Poor-faceted	-	-	-	500	-	-	814
+9	10.1021/ja109268m	1:8:700	Zn(NO3)2·6H2O	1.008	8.039	Methanol	705.236	-	-	RT	1440	Initial	Yes	Poor-faceted	-	-	-	500	-	-	798
+10	10.1039/c0cc05002d	1:70:1238	Zn(NO3)2·6H2O	3.933	276.492	Water	4444.444	-	-	22	5	Yes	Yes	Poor-faceted	-	-	-	110*	-	70	1079
+10	10.1039/c0cc05002d	1:100:1238	Zn(NO3)2·6H2O	3.933	394.641	Water	4444.444	-	-	22	5	Yes	Yes	Aggregated	-	-	-	98*	-	-	-
+10	10.1039/c0cc05002d	1:200:1238	Zn(NO3)2·6H2O	3.933	789.281	Water	4444.444	-	-	22	5	Yes	Yes	Poor-faceted	-	-	-	82*	-	-	-
+11	10.1039/c3cc45308a	1:70:1000	Zn(NO3)2·6H2O	3.449	244.482	Methanol	3460.674	-	-	RT	60	Yes	Yes	Poor-faceted	-	-	-	53*	-	-	-
+11	10.1039/c3cc45308a	1:70:1243	Zn(NO3)2·6H2O	5.681	399.391	Water	7064.444	-	-	RT	5	Yes	Yes	Quasispherical	-	-	-	175*	-	-	-
+12	10.1021/acs.chemmater.6b01087	1:8:1000	Zn(NO3)2·6H2O	9.870	79.040	Methanol	9888.000	-	-	RT	60	Yes	Yes	Quasispherical	-	-	-	90	-	-	-
+12	10.1021/acs.chemmater.6b01087	1:2:2:320	ZnCl2	1.545	3.090	Methanol	494.382	Sodium formate	3.090	100	1140	Autoclave	Yes	-	-	-	-	20000	-	-	-
+13	10.1016/j.colsurfa.2017.02.012	1:8:500	Zn(NO3)2·6H2O	4.941	39.586	Methanol	2471.910	-	-	RT	60	Yes	Yes	Aggregated	-	-	-	25	-	-	1291
+14	10.1039/C3CE42485E	1:8:559	Zn(CH3COO)2·2H2O	1.000	8.000	Methanol	558.652	-	-	RT	60	Yes dropwise	Yes	Random	480	-	-	500	-	-	1477
+14	10.1039/C3CE42485E	1:8:559	Zn(CH3COO)2	1.000	8.000	Methanol	558.652	-	-	RT	60	Yes dropwise	Yes	Faceted	85	-	-	-	-	-	-
+14	10.1039/C3CE42485E	1:8:559	ZnBr2	1.000	8.000	Methanol	558.652	-	-	RT	60	Yes dropwise	Yes	Faceted	1160	-	-	1050	-	-	1713
+14	10.1039/C3CE42485E	1:8:559	ZnCl2	1.000	8.000	Methanol	558.652	-	-	RT	60	Yes dropwise	Yes	Faceted	388	-	-	150	-	-	-
+14	10.1039/C3CE42485E	1:8:559	Zn(NO3)2·6H2O	1.000	8.000	Methanol	558.652	-	-	RT	60	Yes dropwise	Yes	Faceted	192	-	-	141	-	-	1700
+14	10.1039/C3CE42485E	1:8:559	Zn(ClO4)2·6H2O	1.000	8.000	Methanol	558.652	-	-	RT	60	Yes dropwise	Yes	Quasispherical	312	-	-	224	-	-	-
+14	10.1039/C3CE42485E	1:8:559	ZnSO4·7H2O	1.000	8.000	Methanol	558.652	-	-	RT	60	Yes dropwise	Yes	Aggregated	247	-	-	211	-	-	-
+14	10.1039/C3CE42485E	1:8:559	ZnI	1.000	8.000	Methanol	558.652	-	-	RT	60	Yes dropwise	Yes	Quasispherical	589	-	-	500	-	-	-
+15	10.1038/nchem.1272	1:1:742	Zn(NO3)2·6H2O	0.375	0.375	Methanol	741.573	-	-	RT	1440	No	No	Faceted	-	-	-	458*	-	-	1643
+16	10.1021/acs.cgd.9b01444	1:8:988	Zn(NO3)2·6H2O	1.000	8.000	Methanol	988.000	-	-	RT	60	Yes	Yes	Aggregated	-	-	-	100	-	-	-
+16	10.1021/acs.cgd.9b01444	1:50:988	Zn(NO3)2·6H2O	1.000	50.000	Methanol	988.000	-	-	RT	60	Yes	No	Aggregated	-	-	-	128	-	-	-
+16	10.1021/acs.cgd.9b01444	1:100:988	Zn(NO3)2·6H2O	1.000	100.000	Methanol	988.000	-	-	RT	60	Yes	No	Aggregated	-	-	-	128	-	-	-
+17	10.1021/jacs.5b11720	1:37:1080	Zn(NO3)2·6H2O	0.660	24.360	Water	712.000	Doxorubicin (DOX)	4348.520	RT	15	Yes	No	-	150	-	-	180	-	-	-
+17	10.1021/jacs.5b11720	1:37:1080	Zn(NO3)2·6H2O	0.660	24.360	Water	712.000	Doxorubicin (DOX)	13044.480	RT	15	Yes	No	-	200	-	-	210	-	-	-
+17	10.1021/jacs.5b11720	1:37:1080	Zn(NO3)2·6H2O	0.660	24.360	Water	712.000	Doxorubicin (DOX)	21740.800	RT	15	Yes	No	-	250	-	-	250	-	-	-
+17	10.1021/jacs.5b11720	1:37:1080	Zn(NO3)2·6H2O	0.660	24.360	Water	712.000	-	0.000	RT	15	Yes	No	Poor-faceted	100	-	-	120	-	-	1245
+18	10.1039/c4nr00348a	1:8:700	Zn(NO3)2·6H2O	2.470	19.760	Methanol	1729.000	-	-	RT	60	No	No	Faceted	-	-	-	50	-	-	1667
+19	10.1021/nn406590q	1:8:350	Zn(NO3)2·6H2O	0.500	4.020	Methanol	176.700	Fluorescein	0.001	RT	5	Yes	No	-	150	-	-	80	-	-	-
+19	10.1021/nn406590q	1:8:350	Zn(NO3)2·6H2O	0.500	4.020	Methanol	176.700	Camptothecin	0.003	RT	5	Yes	No	-	-	-	-	-	-	-	-
+20	10.1021/nl5026419	1:1:1976	Zn(NO3)2·6H2O	1.250	1.250	Methanol	2470.000	Polyvinylpyrrolidone (PVP)	2.5 mg / 0.75 mg	RT	1440	No	No	-	-	-	-	250	-	-	-
+20	10.1021/nl5026419	1:1:1976	Zn(NO3)2·6H2O	1.250	1.250	Methanol	2470.000	-	-	RT	1440	No	No	Faceted	-	-	-	2500*	-	-	-
+21	10.1021/ja5084128	1:8:494	Zn(NO3)2·6H2O	5.000	40.000	Methanol	2470.000	-	-	RT	120	Yes	No	Faceted	-	-	-	100	-	-	-
+22	10.1126/science.aao3403	1:1.04:274	Zn(NO3)2·6H2O	19.765	20.585	DMF	5424.545	-	-	140	1440	-	No	Faceted	-	-	-	10000*	-	-	1397
+23	10.1021/cs1000625	1:0.9:265	Zn(NO3)2·6H2O	6.330	5.820	DMF	1679.026	-	-	140	1440	-	No	Faceted	143000	-	-	150*	-	-	-
+24	10.1021/jz300855a	1:5:1000	Zn(NO3)2·6H2O	1.977	9.883	Methanol	1977.528	-	-	RT	7	Yes	No	Quasispherical	-	-	-	26	-	-	1615
+24	10.1021/jz300855a	1:2:4:1000	Zn(NO3)2·6H2O	1.977	3.954	Methanol	1977.528	Sodium formate	7.908	90	1440	Initial	No	Faceted	-	-	-	7900	-	-	-
+24	10.1021/jz300855a	1:2:1:166.5	Zn(NO3)2·6H2O	11.862	23.724	Methanol	329.258	Sodium formate	11.862	90	1440	Initial	No	Faceted	-	-	-	162000	-	-	-
+25	10.1039/c4ee01382d	1:4:500	Zn(NO3)2·6H2O	10.000	40.000	Methanol	4943.820	Sodium acetate trihydrate	40.000	RT	1440	No	No	Faceted	-	-	-	1000	-	-	-
+25	10.1039/c4ee01382d	1:4:350	Zn(NO3)2·6H2O	10.000	40.000	Ethanol	3500.000	-	-	RT	1440	No	No	Poor-faceted	-	-	-	3000	-	-	-
+26	10.1021/acscatal.6b02966	1:8:1000	Zn(NO3)2·6H2O	9.870	79.400	Methanol	10000.000	-	-	RT	60	Yes	No	Poor-faceted	-	-	-	50	-	-	-
+27	10.1021/ja1058229	1:8:1000	Zn(NO3)2·6H2O	0.987	7.904	Methanol	988.764	-	-	RT	60	Yes	No	Faceted	-	-	-	34*	-	-	1641
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Methanol	4444.444	-	-	120	360	No	Yes	Quasispherical	-	-	-	35	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	-	-	120	360	No	Yes	Faceted	-	-	-	4000	-	-	1200
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Cetyltrimethylammonium bromide (CTAB)	0.0025 % w/w	120	360	No	Yes	-	-	-	-	2750	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Cetyltrimethylammonium bromide (CTAB)	0.005 % w/w	120	360	No	Yes	-	-	-	-	1500	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Cetyltrimethylammonium bromide (CTAB)	0.0075 % w/w	120	360	No	Yes	-	-	-	-	750	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Cetyltrimethylammonium bromide (CTAB)	0.01 % w/w	120	360	No	Yes	-	-	-	-	500	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Cetyltrimethylammonium bromide (CTAB)	0.0125 % w/w	120	360	No	Yes	-	-	-	-	250	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Cetyltrimethylammonium bromide (CTAB)	0.018 % w/w	120	360	No	Yes	-	-	-	-	190	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Cetyltrimethylammonium bromide (CTAB)	0.025 % w/w	120	360	No	Yes	-	-	-	-	108	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Trimethylstearylammonium chloride (STAC)	0.0025 % w/w	120	360	No	Yes	-	-	-	-	1500	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Trimethylstearylammonium chloride (STAC)	0.01 % w/w	120	360	No	Yes	-	-	-	-	1500	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Trimethylstearylammonium chloride (STAC)	0.025 % w/w	120	360	No	Yes	-	-	-	-	200	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Tetrapropylammonium bromide (TPABr)	0.0019% w/w	120	360	No	No	-	-	-	-	2000	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Tetrapropylammonium bromide (TPABr)	0.0075% w/w	120	360	No	No	-	-	-	-	2000	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Cetyltrimethylammonium chloride (CTAC)	0.0019% w/w	120	360	No	No	-	-	-	-	1000	-	-	-
+28	10.1039/c1ce05780d	1:55:4444	Zn(NO3)2·6H2O	0.975	55.290	Water	4444.444	Cetyltrimethylammonium chloride (CTAC)	0.0075% w/w	120	360	No	No	-	-	-	-	1000	-	-	-
+29	10.1002/anie.201507692	1:0.5:60	Zn(NO3)2·6H2O	8.000	4.000	Methanol	494.382	-	-	RT	30	Yes	No	Faceted	-	-	-	120*	-	-	799
+30	10.1039/C6TA07860E	1:8:741	Zn(NO3)2·6H2O	1.000	8.000	Methanol	741.000	-	-	RT	1440	Yes	No	Aggregated	-	-	-	80	-	-	1800
+31	10.1021/jz402019d	1:5:1000	Zn(NO3)2·6H2O	1.977	9.883	Methanol	2000.000	-	-	RT	7	Yes	No	Quasispherical	-	-	-	50	-	-	-
+31	10.1021/jz402019d	1:2:1000	Zn(NO3)2·6H2O	1.977	3.954	Methanol	2000.000	Sodium formate	7.908	90	1440	No	No	-	-	-	-	16000	-	-	-
+31	10.1021/jz402019d	1:2:166	Zn(NO3)2·6H2O	11.862	23.724	Methanol	2000.000	Sodium formate	11.862	90	1440	No	No	-	-	-	-	324000	-	-	-
+32	10.1021/la401471g	1:2:96	Zn(NO3)2·6H2O	3.360	6.720	DMF	322.890	-	-	140	1440	Yes	No	-	-	-	-	10000	-	-	-
+33	10.1016/j.jhazmat.2014.03.047	1:3:1020	Zn(CH3COO)2	0.970	3.203	Methanol	988.764	-	-	RT	1440	Initial	No	-	-	-	-	-	-	36.3*	1501
+34	10.1016/j.micromeso.2013.10.003	1:2:160	Zn(NO3)2·6H2O	2.000	4.000	Water	2000.000	Ammonia (NH3)	64.000	RT	10	Initial	No	Faceted	-	-	-	800	-	-	1079
+34	10.1016/j.micromeso.2013.10.003	1:2:160	(Zn(CH3COO)2.2H2O	2.000	4.000	Water	2000.000	Ammonia (NH3)	64.000	RT	10	Initial	No	Faceted	-	-	-	1000	-	-	-
+34	10.1016/j.micromeso.2013.10.003	1:2:160	ZnCl2	2.000	4.000	Water	2000.000	Ammonia (NH3)	64.000	RT	10	Initial	No	Faceted	-	-	-	1000	-	-	-
+35	10.1016/j.cej.2015.02.094	1:1:1000	Zn(NO3)2·6H2O	2.000	2.000	Methanol	1977.000	-	-	RT	1440	Initial	No	Faceted	-	-	-	4000	-	-	1549
+35	10.1016/j.cej.2015.02.094	1:1:325	Zn(NO3)2·6H2O	2.000	2.000	DMF	645.000	-	-	140	1440	Initial	No	Faceted	-	-	-	175000	-	-	1370
+36	10.1021/am403079n	1:8:1003	Zn(NO3)2·6H2O	3.943	31.608	Methanol	3955.056	-	-	RT	60	Yes	No	Faceted	-	-	-	32	-	-	1628
+37	10.1016/j.nanoen.2016.10.017	1:2:700	Zn(NO3)2·6H2O	2.720	6.400	Methanol	2000.000	-	-	100	720	Yes	No	-	-	-	-	500	-	-	-
+38	10.1002/adfm.201705356	1:3:350	Zn(NO3)2·6H2O	2.070	6.400	Methanol	741.000	-	-	35	720	Initial	No	Aggregated	-	-	-	50	-	-	-
+39	10.1038/nmat4852	1:50:4000	Zn(NO3)2·6H2O	0.240	13.200	Water	1111.111	Cetyltrimethylammonium bromide (CTAB)	0.008	RT	1440	Initial	No	Faceted	-	-	-	117	-	-	1553
+39	10.1038/nmat4852	1:2:600	Zn(NO3)2·6H2O	1.360	3.200	Methanol	990.000	-	-	RT	1440	Initial	No	Faceted	-	-	-	700	-	-	1635
+40	10.1021/jacs.7b06859	1:70:1238	Zn(NO3)2·6H2O	3.994	279.573	Water	4944.444	-	-	35	2	Yes	No	Aggregated	-	-	-	75	-	-	-
+41	10.1016/j.chroma.2013.06.064	1:1:350	Zn(NO3)2·6H2O	0.700	0.730	DMF	250.000	-	-	140	1440	No	No	-	-	-	-	10000	-	-	-
+42	10.1038/s41467-019-10218-9	1:5:1150	Zn(NO3)2·6H2O	4.340	19.740	Methanol	5000.000	-	-	RT	1440	No	No	Poor-faceted	-	-	-	92	-	-	-
+43	10.1016/j.seppur.2017.11.068	1:1:300	Zn(NO3)2·6H2O	8.030	7.310	DMF	2500.000	-	-	140	1440	No	No	Poor-faceted	-	-	-	2000	-	-	-
+44	10.1039/c4ee01009d	1:4:600	Zn(NO3)2·6H2O	20.700	82.700	Methanol	12400.000	-	-	RT	1440	Yes	No	Aggregated	-	-	-	25	-	-	1567
+46	10.1002/anie.201102071	1:4:1000	Zn(NO3)2·6H2O	2.469	9.874	Methanol	2471.000	-	-	RT	1440	No	Yes	Poor-faceted	-	-	-	65	-	-	-
+47	10.1016/j.catcom.2012.12.003	1:8:350	Zn(NO3)2·6H2O	8.000	64.400	Methanol	2800.000	-	-	RT	480	Yes	No	Faceted	-	-	-	235	-	-	-
+48	10.1021/jp508381m	1:16:1470	Zn(NO3)2·6H2O	1.680	26.830	Methanol	2471.000	-	-	RT	480	Yes	No	Faceted	-	-	-	150	-	-	-
+49	10.1021/jacs.5b00803	1:69:1320	Zn(NO3)2·6H2O	3.700	276.000	Water	4888.889	-	-	RT	720	Yes	No	Aggregated	-	-	-	338	-	-	-
+50	10.1039/c6ta02420c	1:8:353	Zn(NO3)2·6H2O	5.670	45.000	Methanol	1977.000	-	-	RT	1440	Yes	No	Aggregated	-	-	-	85	-	-	-
+51	10.1039/c5ra04033g	1:70:1280	Zn(NO3)2·6H2O	1.000	70.000	Water	1280.000	-	-	RT	1440	No	No	Quasispherical	-	-	-	110	-	-	-
+51	10.1039/c5ra04033g	1:35:1280	Zn(NO3)2·6H2O	1.000	35.000	Water	1280.000	-	-	RT	1440	No	No	Quasispherical	-	-	-	200	-	-	-
+51	10.1039/c5ra04033g	1:70:1280	Zn(CH3COO)2·2H2O	1.000	70.000	Water	1280.000	-	-	RT	1440	No	No	Faceted	-	-	-	205	-	-	-
+51	10.1039/c5ra04033g	1:35:1280	Zn(CH3COO)2·2H2O	1.000	35.000	Water	1280.000	-	-	RT	1440	No	No	Faceted	-	-	-	620	-	-	-
+51	10.1039/c5ra04033g	1:70:1280	ZnCl2	1.000	70.000	Water	1280.000	-	-	RT	1440	No	No	Quasispherical	-	-	-	110	-	-	-
+51	10.1039/c5ra04033g	1:35:1280	ZnCl2	1.000	35.000	Water	1280.000	-	-	RT	1440	No	No	Quasispherical	-	-	-	500	-	-	-
+51	10.1039/c5ra04033g	1:70:1280	ZnI2	1.000	70.000	Water	1280.000	-	--	RT	1440	No	No	Aggregated	-	-	-	50	-	-	-
+51	10.1039/c5ra04033g	1:35:1280	ZnI2	1.000	35.000	Water	1280.000	-	-	RT	1440	No	No	Aggregated	-	-	-	375	-	-	-
+51	10.1039/c5ra04033g	1:70:1280	ZnBr2	1.000	70.000	Water	1280.000	-	-	RT	1440	No	No	Quasispherical	-	-	-	40	-	-	-
+51	10.1039/c5ra04033g	1:35:1280	ZnBr2	1.000	35.000	Water	1280.000	-	-	RT	1440	No	No	Quasispherical	-	-	-	360	-	-	-
+52	10.1038/NCHEM.2875	1:27.2:555	Zn(CH3COO)2·2H2O	1.000	27.200	Water	555.556	Cetyltrimethylammonium bromide (CTAB)	0.005	RT	120	No	No	Faceted	-	-	-	178	-	-	-
+52	10.1038/NCHEM.2875	1:27.2:555	Zn(CH3COO)2·2H2O	1.000	27.200	Water	555.556	Cetyltrimethylammonium bromide (CTAB)	0.005	RT	120	No	No	Faceted	-	-	-	193	-	-	-
+52	10.1038/NCHEM.2875	1:25.8:555	Zn(CH3COO)2·2H2O	1.000	25.800	Water	555.556	Cetyltrimethylammonium bromide (CTAB)	0.005	RT	120	No	No	Faceted	-	-	-	210	-	-	-
+52	10.1038/NCHEM.2875	1:27.2:555	Zn(CH3COO)2·2H2O	1.000	27.200	Water	555.556	Cetyltrimethylammonium bromide (CTAB)	0.004	RT	120	No	No	Faceted	-	-	-	227	-	-	-
+52	10.1038/NCHEM.2875	1:27.2:555	Zn(CH3COO)2·2H2O	1.000	27.200	Water	555.556	-	-	RT	1440	No	No	Faceted	-	-	-	530	-	-	-
+53	10.1021/jp407792a	1:8.13:1000	Zn(NO3)2·6H2O	1.230	9.870	Methanol	1235.000	-	-	RT	1440	No	No	Faceted	-	-	-	50	-	-	-
+53	10.1021/jp407792a	1:1:200	Zn(NO3)2·6H2O	0.800	0.700	DMF	232.000	-	-	140	4320	No	No	-	-	-	-	5000	-	-	-
+54	10.1021/jacs.5b00817	1:1:370	Zn(NO3)2·6H2O	1.000	1.000	Methanol	370.000	-	-	RT	60	No	Yes	Faceted	-	-	-	400	-	-	-
+54	10.1021/jacs.5b00817	1:8:370	Zn(NO3)2·6H2O	1.000	8.000	Methanol	370.000	-	-	RT	60	No	Yes	Faceted	-	-	-	50	-	-	-
+55	10.1002/smll.201704282	1:4:278	Zn(NO3)2·6H2O	8.000	30.000	Methanol	2224.000	-	-	RT	600	Yes	No	Faceted	-	-	-	200	-	-	-
+56	10.1039/C6NR08987A	1:4:1150	Zn(NO3)2·6H2O	2.000	8.000	Methanol	2373.000	-	-	RT	240	Yes	No	Faceted	-	-	-	50	-	-	-
+56	10.1039/C6NR08987A	1:8:2373	Zn(NO3)2·6H2O	1.000	8.000	Methanol	2373.000	-	-	RT	240	Yes	No	Faceted	-	-	-	200	-	-	-
+56	10.1039/C6NR08987A	1:2:600	Zn(NO3)2·6H2O	4.000	8.000	Methanol	2373.000	-	-	RT	240	Yes	No	Faceted	-	-	-	500	-	-	-
+57	10.1002/adfm.201802596	1:8:742	Zn(NO3)2·6H2O	1.997	16.005	Methanol	1483.146	-	-	35	240	Yes	No	Aggregated	-	-	-	100*	-	-	-
+58	10.1039/c3nr04390h	1:8:8:2233	Zn(NO3)2·6H2O	1.244	9.866	Water	2777.778	Triethylamine (TEA)	9.882	RT	720	Yes	No	Aggregated	-	-	-	50	-	-	587
+59	10.1016/j.chemphys.2012.12.012	1:70:1238	Zn(NO3)2·6H2O	3.933	276.492	Water	4444.444	-	-	RT	10	Yes	No	Faceted	-	-	-	200*	-	-	1475
+60	10.1039/c3ta12433a	1:8:1002	Zn(NO3)2·6H2O	1.973	15.810	Methanol	1977.528	-	-	RT	120	Yes	No	Faceted	-	-	-	100*	-	-	-
+61	10.1002/adfm.201603607	1:8:1000	Zn(NO3)2·6H2O	2.470	19.850	Methanol	2471.910	-	-	RT	60	Yes	Yes	Poor-faceted	-	-	-	40	-	-	-
+61	10.1002/adfm.201603607	1:8:686	Zn(NO3)2·6H2O	3.600	28.710	Methanol	2471.910	-	-	RT	1440	Yes	Yes	Poor-faceted	-	-	-	80	-	-	-
+61	10.1002/adfm.201603607	1:100:2222	Zn(NO3)2·6H2O	2.500	250.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Poor-faceted	-	-	-	320	-	-	-
+62	10.1021/acs.jpcc.5b09520	1:60:0.02:2222	Zn(NO3)2·6H2O	2.500	150.000	Water	5555.556	Polyoxyethylene (23) lauryl ether (Brij 78)	0.050	RT	1440	Yes	Yes	Poor-faceted	-	-	-	60	-	-	1660
+62	10.1021/acs.jpcc.5b09520	1:80:2222	Zn(NO3)2·6H2O	2.500	200.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Poor-faceted	-	-	-	330	-	-	1620
+62	10.1021/acs.jpcc.5b09520	1:60:0.008:2222	Zn(CH3COO)2·2H2O	2.500	150.000	Water	5555.556	Cetyltrimethylammonium bromide (CTAB)	0.020	RT	1440	Yes	Yes	Faceted	-	-	-	470	-	-	1730
+62	10.1021/acs.jpcc.5b09520	1:60:2222	Zn(NO3)2·6H2O	2.500	150.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Poor-faceted	-	-	-	730	-	-	1680
+62	10.1021/acs.jpcc.5b09520	1:60:2222	Zn(CH3COO)2·2H2O	2.500	150.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Faceted	-	-	-	1200	-	-	1660
+62	10.1021/acs.jpcc.5b09520	1:40:2222	Zn(NO3)2·6H2O	2.500	100.000	Water	5555.556	-	-	RT	1440	Yes	Yes	Faceted	-	-	-	2100	-	-	1520
+63	10.1021/acsami.7b05142	1:36:727	Zn(NO3)2·6H2O	0.336	12.180	Water	244.444	-	-	RT	600	Yes	No	Poor-faceted	147	-	-	-	-	-	-
+64	10.1039/c5ta00524h	1:4:342	Zn(NO3)2·6H2O	10.000	40.000	Ethanol	3425.222	-	-	RT	720	Initial	Yes	Faceted	-	-	-	2000	-	-	1979
+64	10.1039/c5ta00524h	1:4:4:494	Zn(NO3)2·6H2O	10.000	40.000	Methanol	4943.820	Sodium acetate	40.000	RT	720	Initial	Yes	Faceted	-	-	-	800	-	-	1678
+64	10.1039/c5ta00524h	1:8:989	Zn(NO3)2·6H2O	10.000	80.000	Methanol	9887.640	-	-	RT	2880	Initial	Yes	Faceted	-	-	-	200	-	-	1672
+64	10.1039/c5ta00524h	1:4:494	Zn(NO3)2·6H2O	10.000	40.000	Methanol	4943.820	-	-	RT	720	Initial	Yes	Faceted	-	-	-	70	-	-	1662
+64	10.1039/c5ta00524h	1:4:4:494	Zn(NO3)2·6H2O	10.000	40.000	Methanol	4943.820	Triethylamine (TEA)	40.000	RT	120	Initial	Yes	-	-	-	-	15	-	-	1393
+65	10.1039/C4RA03593C	1:6:2.14:500	Zn(NO3)2·6H2O	6.720	40.430	Water	3364.444	Triethylamine (TEA)	14.349	RT	30	Yes	Yes	Faceted	-	-	-	287	-	-	491
+65	10.1039/C4RA03593C	1:6:2.67:500	Zn(NO3)2·6H2O	6.720	40.430	Water	3364.444	Triethylamine (TEA)	17.937	RT	30	Yes	Yes	Faceted	-	-	-	162	-	-	420
+65	10.1039/C4RA03593C	1:6:3.2:500	Zn(NO3)2·6H2O	6.720	40.430	Water	3364.444	Triethylamine (TEA)	21.524	RT	30	Yes	Yes	Faceted	-	-	-	133	-	-	418
+65	10.1039/C4RA03593C	1:6:3.74:500	Zn(NO3)2·6H2O	6.720	40.430	Water	3364.444	Triethylamine (TEA)	25.111	RT	30	Yes	Yes	Faceted	-	-	-	141	-	-	428
+66	10.1016/j.cej.2014.08.075	1:70:1243	Zn(NO3)2·6H2O	3.933	276.492	Water	4888.889	-	-	RT	5	Yes	No	Poor-faceted	-	-	-	100	-	-	-
+67	10.1016/j.micromeso.2015.08.041	1:8:996	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	-15	60	Yes	Yes	Quasispherical	-	-	-	78	-	30	1630
+67	10.1016/j.micromeso.2015.08.041	1:8:996	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	-5	60	Yes	Yes	-	-	-	-	59	-	30	1711
+67	10.1016/j.micromeso.2015.08.041	1:8:996	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	2	60	Yes	Yes	-	-	-	-	56	-	29	1816
+67	10.1016/j.micromeso.2015.08.041	1:8:996	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	25	60	Yes	Yes	Quasispherical	-	-	-	41	-	27	1609
+67	10.1016/j.micromeso.2015.08.041	1:8:996	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	40	60	Yes	Yes	-	-	-	-	30	-	23	1653
+67	10.1016/j.micromeso.2015.08.041	1:8:996	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	50	60	Yes	Yes	-	-	-	-	26	-	22	1784
+67	10.1016/j.micromeso.2015.08.041	1:8:996	Zn(NO3)2·4H2O	2.480	19.990	Methanol	2471.910	-	-	60	60	Yes	Yes	Quasispherical	-	-	-	27	-	20	1724
+68	10.1021/acs.inorgchem.9b00288	1:8:437	Zn(NO3)2·6H2O	2.824	24.361	Methanol	1235.955	-	-	RT	1440	Initial (30 min)	No	Faceted	-	-	-	220	-	-	-
+69	10.1016/j.micromeso.2016.08.022	1:60:2222	Zn(NO3)2·6H2O	2.500	150.000	Water	5555.556	-	-	RT	1440	Yes	No	Poor-faceted	-	-	-	200*	-	-	1384
+70	10.1080/02726351.2014.920445	1:7.9:695	Zn(NO3)2·6H2O	9.850	79.000	Methanol	6858.443	-	-	RT	5	Yes	Yes	Quasispherical	-	-	-	77	-	-	-
+70	10.1080/02726351.2014.920445	1:7.9:695	Zn(NO3)2·6H2O	9.850	79.000	Methanol	6858.443	-	-	RT	60	Yes	Yes	Quasispherical	-	-	-	80	-	-	1386
+70	10.1080/02726351.2014.920445	1:7.9:695	Zn(NO3)2·6H2O	9.850	79.000	Methanol	6858.443	-	-	RT	1440	Yes	Yes	Quasispherical	-	-	-	80	-	-	-
+70	10.1080/02726351.2014.920445	1:7.9:86.7	Zn(NO3)2·6H2O	9.850	79.000	Methanol	855.578	-	-	RT	60	Yes	Yes	Aggregated	-	-	-	330	-	-	1344
+70	10.1080/02726351.2014.920445	1:7.9:1002	Zn(NO3)2·6H2O	9.850	79.000	Methanol	9888.000	-	-	RT	60	Yes	Yes	Aggregated	-	-	-	40	-	-	1266
+71	10.1039/c6dt00565a	1:70:1242	Zn(NO3)2·6H2O	3.936	276.800	Water	4888.889	-	-	RT	5	SI	Yes	Aggregated	-	-	-	140	-	-	1740
+71	10.1039/c6dt00565a	1:100:2222	Zn(NO3)2·6H2O	2.500	249.300	Water	5555.556	-	-	RT	1440	SI	Yes	Aggregated	-	-	-	213	-	-	1702
+71	10.1039/c6dt00565a	1:60:2222	Zn(NO3)2·6H2O	2.500	149.400	Water	5555.556	-	-	RT	1440	SI	Yes	Quasispherical	-	-	-	608	-	-	1739
+71	10.1039/c6dt00565a	1:40:2222	Zn(NO3)2·6H2O	2.500	99.900	Water	5555.556	-	-	RT	1440	SI	Yes	Quasispherical	-	-	-	1600	-	-	1799
+72	10.1016/j.apsusc.2017.06.183	1:4:94	Zn(NO3)2·6H2O	3.000	12.000	DMSO	281.582	-	-	40	30	Yes	Yes	Faceted	-	-	-	95*	-	-	1880
+72	10.1016/j.apsusc.2017.06.183	1:4:165	Zn(NO3)2·6H2O	3.000	12.000	Methanol	494.382	-	-	40	30	Yes	Yes	Poor-faceted	-	-	-	428*	-	-	1315
+72	10.1016/j.apsusc.2017.06.183	1:4:86	Zn(NO3)2·6H2O	3.000	12.000	DMF	258.312	-	-	40	30	Yes	Yes	Faceted	-	-	-	80*	-	-	1579
+73	10.1016/j.tetlet.2016.11.070	1:70:2222	Zn(NO3)2·6H2O	2.250	157.500	Water	5000.000	-	-	RT	60	Yes	No	Quasispherical	-	-	-	355	-	-	1786
+74	10.1016/j.micromeso.2019.109568	1:4:1007	Zn(NO3)2·6H2O	2.454	9.866	Methanol	2471.910	-	-	RT	1440	Initial	No	Faceted	-	-	-	100	-	-	1188
+75	10.1021/acs.jpcc.5b01519	1:8:1002	Zn(NO3)2·6H2O	9.870	79.040	Methanol	9887.640	-	-	RT	60	No	Yes	Aggregated	-	-	-	90	-	-	1690
+75	10.1021/acs.jpcc.5b01519	1:82:1450	Zn(NO3)2·6H2O	3.370	276.500	Water	4888.889	-	-	RT	20	Yes	Yes	Quasispherical	-	-	-	420	-	-	1580
+76	10.1002/cjce.23155	1:4:1111	Zn(NO3)2·6H2O	1.000	4.000	Water	1111.111	-	-	20	24	Yes	Yes	-	-	-	-	0	-	0	-
+76	10.1002/cjce.23155	1:4:495	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	20	24	Yes	Yes	-	-	-	-	59	-	32	-
+76	10.1002/cjce.23155	1:4:342	Zn(NO3)2·6H2O	1.000	4.000	Ethanol	342.522	-	-	20	24	Yes	Yes	-	-	-	-	67	-	38	-
+76	10.1002/cjce.23155	1:4:263	Zn(NO3)2·6H2O	1.000	4.000	n-propanol	262.939	-	-	20	24	Yes	Yes	-	-	-	-	77	-	40	-
+76	10.1002/cjce.23155	1:4:262	Zn(NO3)2·6H2O	1.000	4.000	i-propanol	261.707	-	-	20	24	Yes	Yes	-	-	-	-	90	-	50	-
+76	10.1002/cjce.23155	1:4:247	Zn(NO3)2·6H2O	1.000	4.000	Methanol	247.191	-	-	20	24	Yes	Yes	-	-	-	-	100	-	62	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	20	24	Yes	Yes	-	-	-	-	59	-	32	-
+76	10.1002/cjce.23155	1:4:742	Zn(NO3)2·6H2O	1.000	4.000	Methanol	741.573	-	-	20	24	Yes	Yes	-	-	-	-	40 & 115	-	47	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	50	6	No	Yes	-	-	-	-	40	-	32	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	50	6	No	Yes	-	-	-	-	32	-	30	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	50	6	No	Yes	-	-	-	-	48	-	34	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	50	6	No	Yes	-	-	-	-	70	-	45	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	20	6	Yes	Yes	-	-	-	-	58	-	32	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	20	6	No	Yes	-	-	-	-	35	-	31	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	20	6	No	Yes	-	-	-	-	35	-	31	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	20	12	No	Yes	-	-	-	-	52	-	31	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	20	18	No	Yes	-	-	-	-	54	-	32	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	20	24	No	Yes	-	-	-	-	67	-	34	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	20	30	No	Yes	-	-	-	-	102	-	48	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	20	6	No	Yes	-	-	-	-	35	-	31	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	50	6	No	Yes	-	-	-	-	32	-	30	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	80	6	No	Yes	-	-	-	-	43	-	32	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	120	6	No	Yes	-	-	-	-	48	-	32	-
+76	10.1002/cjce.23155	1:4:494	Zn(NO3)2·6H2O	1.000	4.000	Methanol	494.382	-	-	150	6	No	Yes	-	-	-	-	52	-	35	-
+77	10.1016/j.matchemphys.2020.122869	1:6.7:2225	Zn(CH3COO)2·2H2O	3.888	26.068	Methanol	8651.685	-	-	RT	2880	Initial	Yes	Faceted	-	-	-	1000	-	-	1115
+77	10.1016/j.matchemphys.2020.122869	1:2.7:40:218	Zn(CH3COO)2·2H2O	3.888	6.496	Water	524.628	Ammonia (NH3)	97.069	RT	10	Initial	Yes	Poor-faceted	-	-	-	1000	-	-	1009
+77	10.1016/j.matchemphys.2020.122869	1:16:571	Zn(CH3COO)2·2H2O	3.888	64.961	Water	2222.222	-	-	RT	2880	Initial	Yes	Faceted	-	-	-	1000	-	-	935
+78	10.1016/j.micromeso.2020.110761	1:8:501	Zn(NO3)2·6H2O	2.464	19.817	Methanol	1235.955	-	-	RT	1440	Yes	Yes	Aggregated	150	-	-	45	-	25.83	1513
+78	10.1016/j.micromeso.2020.110761	1:4:0.53:495	Zn(NO3)2·6H2O	2.497	9.957	Methanol	1235.955	Sodium formate	1.313	RT	1440	Yes	Yes	Faceted	200	-	-	120	-	36.28	1453
+78	10.1016/j.micromeso.2020.110761	1:4:0.873:495	Zn(NO3)2·6H2O	2.497	9.957	Methanol	1235.955	Sodium formate	2.179	RT	1440	Yes	Yes	Faceted	500	-	-	250	-	40.81	1264
+78	10.1016/j.micromeso.2020.110761	1:4:1.02:495	Zn(NO3)2·6H2O	2.497	9.957	Methanol	1235.955	Sodium formate	2.548	RT	1440	Yes	Yes	Faceted	570	-	-	450	-	45.25	543
+79	10.1016/j.materresbull.2021.111372	1:20:1745	Zn(NO3)2·6H2O	1.983	40.195	Methanol	3460.674	-	-	RT	1440	Yes	No	Poor-faceted	-	-	-	80	-	-	1061
